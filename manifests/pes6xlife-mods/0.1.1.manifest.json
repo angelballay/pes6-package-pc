@@ -1,0 +1,48 @@
+{
+  "type": "pes6pkg-manifest",
+  "schema": 1,
+  "package": "pes6xlife-mods",
+  "name": "pes6xlife mods",
+  "version": "0.1.1",
+  "released": "2026-12-01",
+  "requires": [],
+  "files": [
+    {
+      "path": "Kitserver/pes6xlife_mods.dll",
+      "size": 737280,
+      "sha256": "8fdea8445a4e0ac05ae56dadf50657899961168048e0395b35fe1119896ae388",
+      "install": true
+    },
+    {
+      "path": "Kitserver/pes6xlife_mods.ini",
+      "size": 19184,
+      "sha256": "2411ca667d0eb0e3728c872d5c35579cbdf7255638771550a346dddbc4d71ab3",
+      "install": true,
+      "mode": "if-absent"
+    },
+    {
+      "path": "Docs/pes6xlife-mods/README.txt",
+      "size": 4492,
+      "sha256": "142000a8c6c9a9e92cc6d7288b2ee1bea2040adcbe5a9c6f361710eaaf0ec0bb",
+      "install": false
+    },
+    {
+      "path": "Docs/pes6xlife-mods/settings.md",
+      "size": 20178,
+      "sha256": "4ca2f3e35f22f975e023da2117e6ebb050b16905ecb374066398eb9034476762",
+      "install": false
+    },
+    {
+      "path": "Docs/pes6xlife-mods/master-league.md",
+      "size": 4606,
+      "sha256": "162fd46044e3459833ad67a79886a034bc91df1305adb933406db87cd07888b0",
+      "install": false
+    },
+    {
+      "path": "Docs/pes6xlife-mods/long-repeats.md",
+      "size": 3075,
+      "sha256": "928290742bc5efe0f4b9b21cef5de99774ca294da19209fdea6ef3fd04f5a850",
+      "install": false
+    }
+  ]
+}

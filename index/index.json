@@ -1,9 +1,9 @@
 {
   "type": "pes6pkg-index",
   "schema": 1,
-  "serial": 6,
-  "issued": "2026-11-23T21:25:58Z",
-  "expires": "2027-02-21T21:25:58Z",
+  "serial": 7,
+  "issued": "2026-12-01T17:59:18Z",
+  "expires": "2027-03-01T17:59:18Z",
   "packages": [
     {
       "package": "hdtext",
@@ -25,18 +25,18 @@
     {
       "package": "pes6xlife-mods",
       "name": "pes6xlife mods",
-      "version": "0.1.0.1",
-      "released": "2026-11-23",
-      "notes": "https://github.com/angelballay/pes6xlife-releases/releases/tag/v0.1.0.1",
+      "version": "0.1.1",
+      "released": "2026-12-01",
+      "notes": "https://github.com/angelballay/pes6xlife-releases/releases/tag/v0.1.1",
       "manifest": {
-        "url": "https://github.com/angelballay/pes6xlife-releases/releases/download/v0.1.0.1/pes6xlife-mods-0.1.0.1.manifest.json",
-        "size": 1359,
-        "sha256": "99f348e68caefed370d400d7f0185a608487b4fbdbbfa3d2a9e1a9e7c7fc4243"
+        "url": "https://github.com/angelballay/pes6xlife-releases/releases/download/v0.1.1/pes6xlife-mods-0.1.1.manifest.json",
+        "size": 1357,
+        "sha256": "3a446f886d12940be429ab69e774709e85ef4c835a711d575a43283ae7c3f4c3"
       },
       "archive": {
-        "url": "https://github.com/angelballay/pes6xlife-releases/releases/download/v0.1.0.1/pes6xlife_mods_v0.1.0.1.zip",
-        "size": 197116,
-        "sha256": "23b911da303aa3991455716517f1236f3c61f98d9be6cb5e21ffb8cb4b9e9a71"
+        "url": "https://github.com/angelballay/pes6xlife-releases/releases/download/v0.1.1/pes6xlife_mods_v0.1.1.zip",
+        "size": 200254,
+        "sha256": "2b1872268ef381baa708d9f1f2b20db8108298a673080f9a964239f9d8edd4e7"
       }
     },
     {
